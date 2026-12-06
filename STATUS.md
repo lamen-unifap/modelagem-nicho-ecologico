@@ -1,6 +1,6 @@
 # Estado do projeto
 
-Atualizado em 29 de novembro de 2026. Este arquivo distingue trabalho executado de trabalho planejado.
+Atualizado em 6 de dezembro de 2026. Este arquivo distingue trabalho executado de trabalho planejado.
 
 ## Situação verificada
 
@@ -13,6 +13,16 @@ Atualizado em 29 de novembro de 2026. Este arquivo distingue trabalho executado 
 - **v1.0-rc.3 em revisão.** Fusão de capítulos (46 → 40) e decisões do autor sobre capa e pacote. O pacote completo de reprodução saiu do caminho da 1.0; resta registrar a atribuição dos dados GBIF por *derived dataset*. Consulte [REVISAO-v1.0-rc.3.md](REVISAO-v1.0-rc.3.md).
 - **v1.0-rc.4 em revisão.** Práticas sem internet nos caps. 7 e 8, indicações de prática nos caps. 29–31, glossário com 27 termos, verificação automática das práticas dos caps. 9–24 e autoria no expediente, na apresentação e no `CITATION.cff`.
 - **Publicação 1.0 pendente.** A versão segue condicionada ao aceite editorial e às decisões de publicação abaixo.
+
+## Decisões do autor para a 1.0
+
+1. Licença do texto e do código. Depois da escolha, acrescentar `LICENSE`, o campo `license` do `CITATION.cff` e a menção no expediente.
+2. Aceite editorial da v1.0-rc.4.
+3. Liberação da exportação em PDF e EPUB pelo workflow manual.
+4. Créditos de produção e agradecimentos no expediente.
+5. Registro do conjunto derivado no GBIF com a conta do autor. A lista de conjuntos e contagens está pronta em [gbif-registro-derivado.md](dados/metadados/gbif-registro-derivado.md).
+6. DOI pelo Zenodo, depois da licença, na release v1.0.
+7. Opcional: subdomínio institucional da UNIFAP para o site.
 
 ## Orientação editorial e próximos marcos
 
@@ -41,9 +51,9 @@ O [projeto editorial](PROJETO-EDITORIAL.md) registra o escopo. Thuiller (2024) o
 - A consulta do Capítulo 6 passou pela API do GBIF. A interface web devolveu HTTP 403 na tentativa automatizada, por isso a conferência visual do roteiro web e a captura ficam para a revisão manual.
 
 - Wallace 2.2.1 restaurou os grupos no RDS e falhou ao recalcular o mapa a partir do RDS reaberto. A repetição via CSV, rasters e scripts passou. A exportação vetorial do polígono exige conferência do CRS.
-- Definir autoria e conferir a diagramação de publicação; o PDF de revisão foi gerado por Typst com metadado provisório. Verificar QGIS e a execução pelo botão Run do MaxEnt. A janela gráfica e as opções visíveis foram conferidas com os insumos fictícios. O ajuste Java em lote e o relatório estão validados.
+- Conferir a diagramação de publicação; o PDF de revisão foi gerado por Typst com metadado provisório. Verificar QGIS e a execução pelo botão Run do MaxEnt. A janela gráfica e as opções visíveis foram conferidas com os insumos fictícios. O ajuste Java em lote e o relatório estão validados.
 - O repositório é público. A validação HTML é executada para Pull Requests em `.github/workflows/validar.yml`. Cada merge na `main` publica o HTML no GitHub Pages (`.github/workflows/publish.yml`): https://lamen-unifap.github.io/modelagem-nicho-ecologico/
-- Completar `CITATION.cff` quando autoria for aprovada; o arquivo atual é provisório e não contém autor.
+- `CITATION.cff` registra autoria, ORCID, afiliação e endereços; falta o campo `license`, que depende da decisão do autor.
 
 ## Histórico de modelagens executadas
 
