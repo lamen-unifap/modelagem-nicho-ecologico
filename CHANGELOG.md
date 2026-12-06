@@ -2,6 +2,9 @@
 
 ## v1.0-rc.4 em revisão
 
+- Repositório transferido para a organização `lamen-unifap`; site publicado em <https://lamen-unifap.github.io/modelagem-nicho-ecologico/> a cada merge na `main`.
+- Lista de conjuntos de origem do GBIF para o registro do conjunto derivado: 5.285 registros únicos de 41 conjuntos (`dados/metadados/gbif-registro-derivado.*`).
+- STATUS atualizado: autoria concluída e decisões pendentes do autor para a 1.0.
 - Práticas sem internet nos caps. 7 (triagem de doze registros fictícios) e 8 (rarefação em três grades), com testes.
 - Caps. 29–31 indicam a prática de transferência com clima fictício para quem não tem os arquivos locais.
 - Glossário ampliado de 16 para 27 termos.
